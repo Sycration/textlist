@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Textlist</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="settings">Settings</string>
+    <string name="new_number">New number</string>
+    <string name="send">Send</string>
+    <string name="attach">Attach</string>
+    <string name="remove">Remove</string>
+    <string name="back">Back</string>
+    <string name="download">Download</string>
+    <string name="downloaded">Downloaded</string>
+    <string name="download_failed">Download failed</string>
+    <string name="open">Open</string>
+    <string name="play">Play</string>
+    <string name="retry">Retry</string>
+    <string name="delete">Delete</string>
+    <string name="not_sent">Not sent</string>
+    <string name="not_received">Message not received</string>
+    <string name="picture">Picture</string>
+    <string name="video">Video</string>
+    <string name="file">File</string>
+    <string name="text_size">Text size</string>
+    <string name="sample">The quick brown fox jumps over the lazy dog</string>
+    <string name="set_default">Set as SMS app</string>
+    <string name="allow_contacts">Allow contacts</string>
+    <string name="too_large">File too large to send</string>
+    <string name="no_app">No app can open this file</string>
+    <string name="messages">Messages</string>
+</resources>
